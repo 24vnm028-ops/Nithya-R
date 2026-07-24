@@ -1,0 +1,6 @@
+{
+  "name": "LifeLink Blood Connect",
+  "description": "Connect blood donors with people in need. Register as donor, find donors by blood group/location, request emergency blood, and manage records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
